@@ -95,19 +95,6 @@
     }
     .card.primary { grid-column: span 4; min-height: 230px; background: var(--navy); color: white; }
     .card.primary p { color: #d4e4ea; }
-    .card.presentation {
-      grid-column: span 12;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      align-items: center;
-      gap: 28px;
-      min-height: 0;
-      padding: 26px 28px;
-      border-color: rgba(233,131,34,.35);
-      background: linear-gradient(115deg, #fff7ec, #ffffff 58%);
-    }
-    .card.presentation h3 { margin-bottom: 7px; font-size: 1.5rem; }
-    .card.presentation .more { margin-top: 0; white-space: nowrap; }
     .kicker {
       color: var(--orange);
       font: 700 .72rem/1.2 Consolas, monospace;
@@ -137,7 +124,6 @@
     @media (max-width: 580px) {
       header { padding-top: 55px; }
       .card, .card.primary, .resource { grid-column: span 12; }
-      .card.presentation { grid-template-columns: 1fr; gap: 12px; }
       .section-title { align-items: start; flex-direction: column; gap: 5px; }
     }
   </style>
@@ -185,21 +171,6 @@
           <p>云 GPU 原尺寸 SVD UNet 的 Baseline/Treatment、分层 FLOPs、访存下界与 Roofline 对照。</p>
         </div>
         <div class="more">进入云 GPU 实验 →</div>
-      </a>
-    </section>
-
-    <div class="section-title">
-      <h2>汇报材料</h2>
-      <span class="section-note">从项目背景到双平台实验结论</span>
-    </div>
-    <section class="grid">
-      <a class="card presentation" href="演讲大纲.html">
-        <div>
-          <div class="kicker">Presentation</div>
-          <h3>演讲大纲：SVD UNet 中 FFN 压缩的 Roofline 分析</h3>
-          <p>完整梳理 DDPM、UNet 与 FFN 的作用，解释本次结构改造，并呈现 RTX 5060 / Jetson Orin 双平台 RQ1–RQ3 结果。</p>
-        </div>
-        <div class="more">打开完整演讲大纲 →</div>
       </a>
     </section>
 
@@ -252,7 +223,8 @@
 
   <footer class="wrap">
     静态站点由 Obsidian 插件 Webpage HTML Export 1.9.2 导出 ·
-    <a href="https://github.com/pineapplepen-gif/computer-organization-project-notes">GitHub 仓库</a>
+    <a href="https://github.com/pineapplepen-gif/computer-organization-project-notes">GitHub 仓库</a> ·
+    <a href="https://github.com/pineapplepen-gif/computer-organization-project-notes/blob/main/%E6%BC%94%E8%AE%B2%E5%A4%A7%E7%BA%B2.md">演讲大纲.md</a>
   </footer>
 </body>
 </html>
